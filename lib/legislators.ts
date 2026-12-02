@@ -26,7 +26,10 @@ export type LegislatorSnapshot = {
 export function getLegislatorSnapshot(today = new Date()): LegislatorSnapshot {
   const todayIso = today.toISOString().slice(0, 10);
   // An entry counts as "currently abroad" iff today is within [departed, returns]
-  const currentlyAbroad = data.abroad.filter(
+  // The daily sync can leave `abroad` empty; without the annotation TypeScript
+  // infers `never[]` from the JSON and the build fails on `a.departed`.
+  const abroad: LegislatorAbroad[] = data.abroad;
+  const currentlyAbroad = abroad.filter(
     (a) => a.departed <= todayIso && todayIso <= a.returns
   );
 
