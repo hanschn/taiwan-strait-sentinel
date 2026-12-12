@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-12T05:15:06+00:00",
+  "updatedAt": "2026-12-12T21:40:35+00:00",
   "question": "中國 2026–27 對台動武機率",
-  "prob": 0.0381,
+  "prob": 0.0377,
   "spread": {
-    "min": 0.0095,
-    "max": 0.10974788390943803
+    "min": 0.009,
+    "max": 0.10961651337921614
   },
   "sources": [
     {
       "name": "Polymarket",
       "kind": "real",
-      "prob": 0.0095,
-      "volume": 3613099.767653,
+      "prob": 0.009,
+      "volume": 3613150.8776529995,
       "volumeLabel": "$3.61M",
       "question": "China x Taiwan military clash before 2027?",
       "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
@@ -20,8 +20,8 @@
     {
       "name": "Manifold",
       "kind": "play",
-      "prob": 0.10974788390943803,
-      "volume": 190380.3206134564,
+      "prob": 0.10961651337921614,
+      "volume": 190390.3206134564,
       "volumeLabel": "190.4K MANA",
       "question": "Will China attempt to invade Taiwan by the end of 2027?",
       "url": "https://manifold.markets/MarlonK/will-china-attempt-to-invade-taiwan",
