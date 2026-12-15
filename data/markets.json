@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-14T03:32:38+00:00",
+  "updatedAt": "2026-12-15T00:44:25+00:00",
   "question": "中國 2026–27 對台動武機率",
-  "prob": 0.0381,
+  "prob": 0.036,
   "spread": {
-    "min": 0.0095,
+    "min": 0.0065,
     "max": 0.10961651337921614
   },
   "sources": [
     {
       "name": "Polymarket",
       "kind": "real",
-      "prob": 0.0095,
-      "volume": 3630876.87682,
+      "prob": 0.0065,
+      "volume": 3630320.230128,
       "volumeLabel": "$3.63M",
       "question": "China x Taiwan military clash before 2027?",
       "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
