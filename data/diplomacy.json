@@ -1,14 +1,20 @@
 {
-  "updated": "2026-12-20",
-  "lastChecked": "2026-12-20T00:37:56+00:00",
+  "updated": "2026-12-21",
+  "lastChecked": "2026-12-21T01:01:29+00:00",
   "windowDays": 14,
-  "count7d": 8,
+  "count7d": 7,
   "events": [
     {
       "title": "美「重量級議員團」訪台 賴清德親接見",
       "source": "三立新聞",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wa3J1STh6dGphNHltakdIb01MbHlleTJQWGhMelI0aWloMGVTR3I1S1RHd2ktRjhsQ01rNUhkYlJtWTRXMENiSzNtcU5CZlUyWVBpSQ?oc=5"
+    },
+    {
+      "title": "外交部長林佳龍午宴歡迎德國國會友台小組跨黨派議員訪問團",
+      "source": "中華民國外交部全球資訊網",
+      "date": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzY2tXVkkteGRZdTRSSzg5NzB6N0R6ZHVOYU1kQTd6Q2c4S3hSMEpGX3B6NmhmeVpXanpvN3lHdWVZZTAzNy1Xd0Jtel9FMkJlbVFLSlRobV9wLWZPYnNsZnoyaFViQQ?oc=5"
     },
     {
       "title": "立陶宛合唱團來台三地巡演！外交部攜手促成 歌聲傳頌雙邊情誼 | 政治快訊 | 要聞",
@@ -27,18 +33,6 @@
       "source": "中天新聞網",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DTWREbHJpYmd4b081S2xnTHhCdFZpejJWQ0dZVjBvbG1BdUVQcmQxYUZNY2EzTUVCbU80c1JYOU0xN2doMHhoSmZ6RFVlUXdVdFhV?oc=5"
-    },
-    {
-      "title": "外交部：邦交國青年圓夢計畫　2026年共83人來台交流",
-      "source": "經濟日報",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UUVNBTzVNMzJjZHRnMUhad1RpVld1VzlraUVqUENnemE2UGpXQ3pLbTRPZlFYbWlVOXhsSmdnYUl3WHc4bDZ6Q19QVXFVWU9yWElJRlFqdllRUdIBX0FVX3lxTFBGZFFBM19DX19GN3BSemRYSFlRZFplNUhVSWl3NFVlclpVSFBLRXJjdXVCVmFUVzFYWWpwTHFwS3Y5OUg3aktTekI2UEFjWEpHSFZ4LTRuemd6MVMxS3FJ?oc=5"
-    },
-    {
-      "title": "外交部：邦交國青年圓夢計畫2026年共83人來台交流- 政治",
-      "source": "華視新聞網",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IeGNlYjBuT1ZIdG5wNDZ4dl9lQ3pmMDBTVnNWaDAxaDk4RmRBU2JsN3FrWDF0VFJJNDMtLU9XR21laVAzWjFuMnhKSHBseE9sY2dZa3ZEVXN4d1d2OF9Pa01jZDdTUXI2N2JldWp2YzczZw?oc=5"
     },
     {
       "title": "川習四會後測風向！ 美智庫專家：美眾院議長將訪台、賴清德會過境美國…",
@@ -75,6 +69,12 @@
       "source": "中華民國外交部全球資訊網",
       "date": "2026-12-11",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zSEh1UjZEMnFCa0dJdkZXZVYxbm9CX2hzUXdCU2hrbHItMVZMRjhSSllfTzVPN0NKdTJYbU1YUEZxelBKclBVa1NhVmFqUnRDbTBSdmZ6SGdpZmRjbTZvSGJ1ell2dw?oc=5"
+    },
+    {
+      "title": "外交部誠摯歡迎巴拿馬共和國跨黨派國會議員訪問團",
+      "source": "中華民國外交部全球資訊網",
+      "date": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iU0Z3OGYxRUtGNEV3TGJld1FnX1ZuMlNDWTlVaENpbmxnQmxfVmcxSWNVS2xIelhMVTByQk0xM3B3b2h1NVg3XzQ3NVM0aGtGY2tBNjZLa1A3cDUzNHlRV0VvSHlFQQ?oc=5"
     }
   ]
 }
