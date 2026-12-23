@@ -1,20 +1,38 @@
 {
-  "updated": "2026-12-22",
-  "lastChecked": "2026-12-22T03:11:02+00:00",
+  "updated": "2026-12-23",
+  "lastChecked": "2026-12-23T02:02:37+00:00",
   "windowDays": 14,
-  "count7d": 7,
+  "count7d": 9,
   "events": [
+    {
+      "title": "2026海外夏令營幹部訪問團訪臺 李姸慧勉僑青推廣臺灣精神",
+      "source": "中華民國僑務委員會",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UUW5sVzdMcTZVUkFQNklIcHZxQ1NlYWlfTndYdk1WamVnOVNJOFR1a3pzRHdZUkcwVGxlY1pMdzBXQ0dnMjhicXZzbTVaTlBMSDVJbEgxQlJHdDNZbDNDeWM0SlNUNTJOMm13NGlSWlRuSjRWQ2VNYUlB?oc=5"
+    },
+    {
+      "title": "賴清德晤歐洲議會訪問團 倡深化合作強化供應鏈安全",
+      "source": "on.cc東網",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPXzNRWEZ3YnRwTEJYdnJDQng0NWk4ekVUNjRoN3BmYUpBV2R4Z0RUUkk3cVVxOUN1bTRweGJsdzNnaHpVZlVmLVZqZGEyWTR6Y0k3V2pudE80bnNiZ2U5aFREbF8yQ0RpLTBCdlZCTk0zTjdYUDdTbkJ4WGstekxfRUxkZDQ1MFZIR3Zj?oc=5"
+    },
+    {
+      "title": "巴拿馬前外交次長訪台林佳龍盼深化雙方各領域交流| 政治",
+      "source": "中央社 CNA",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MMF9zeVhVb3pmRjRVSXhvUjVQUzNTNng3TlREUFByeHg5Mkp4bkxDSDdJTkEyX202UjFzdmgwZHd1aEFyNUx2QzFJbkY1VnltclRlZHlOUjFaRTFTaUxv?oc=5"
+    },
+    {
+      "title": "訪台帶聖誕禮物！歐洲民主黨議員見賴清德、林佳龍：盼拓展台歐太空、國防合作 | 鍾秉哲 | 新聞",
+      "source": "風傳媒",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jem5IenlMekpSTk50YmV5Z2Zlek41MVgxM0ExQVpQVXBXakZwcmt3WFpPS3NXNER6R0J5OTZZVFNFMlZfeXJGQ0p6U3p5QQ?oc=5"
+    },
     {
       "title": "美「重量級議員團」訪台 賴清德親接見",
       "source": "三立新聞",
       "date": "2026-12-18",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wa3J1STh6dGphNHltakdIb01MbHlleTJQWGhMelI0aWloMGVTR3I1S1RHd2ktRjhsQ01rNUhkYlJtWTRXMENiSzNtcU5CZlUyWVBpSQ?oc=5"
-    },
-    {
-      "title": "外交部歡迎「加拿大聯邦參議員訪問團」訪問台灣",
-      "source": "中華民國外交部全球資訊網",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xLWs5NG1Odnl2LUo5SVNaQVhZa3JTbVBZajNUSWNDWWkxOWRXaUxNamZHbjFVcU9BQTFwZ0pUUV84enQ5Vk95WGNoU1YzNnJmYUNtd29tU1dkOE5LbE5jNjJTZEYtQQ?oc=5"
     },
     {
       "title": "外交部長林佳龍午宴歡迎德國國會友台小組跨黨派議員訪問團",
@@ -35,6 +53,12 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kMGZTNFVreWo3MXV0Nm12a0FNUDFBOTUtekJic2JHWk1ZTVhQVmotLTB0cU96WEx1U0FvZkZwYzdIMlJzZU81NENvTnM3U3ZwLWNTZEprekcwQjE5c2did3BvYTFoUQ?oc=5"
     },
     {
+      "title": "外交部長林佳龍午宴歡迎捷克跨黨派國會議員團訪台",
+      "source": "中華民國外交部全球資訊網",
+      "date": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HUDNyYlcybWZpM09EXzA2b0ZZYkhtNEd3VXh5VXFUSjBKblBWdnBjbjRCWTF0Z1dVbC00anJFdnRrRFVtTFV0OC13aElzQlZvQ0k4NzZRYk93bURneU1oeU9UZjVueDhjUEo3ZkY3dw?oc=5"
+    },
+    {
       "title": "賴清德明年過境美國機會增？美智庫點名準眾院議長可能訪台",
       "source": "中天新聞網",
       "date": "2026-12-15",
@@ -47,34 +71,10 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41QnNPc1F6VThfYWtwSjZsV19vNGtid0tDZktTREVwd3ZkbzhNaXd5ay03UzFOUE5FeU5GX01OYkRxNTVtWWthSk94WkpoVTMwSXZwcmVfQUJ2ck05LVVR?oc=5"
     },
     {
-      "title": "川習四會後測風向！ 美智庫專家：美眾院議長將訪台、賴清德會過境美國…",
-      "source": "太報 TaiSounds",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BNHNPWU5sS2hERnlzaEgzU0xWZ3dsdnNyOU9EckZNQ0NTWXVQalRjU3Q3aGt3c1FpNUpnaFExMFZtYlZvc2pydXpOQnIzSUxwbkJFdUZrRXhYRnZr?oc=5"
-    },
-    {
-      "title": "外交部：帛琉艾萊州長訪台 深化地方政府間合作關係|戰略臺灣",
-      "source": "僑新聞",
-      "date": "2026-12-14",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiZmxiTHZDdzhrRmRNT195TFlIMTdMdUY1MFl0dnpjWEdsQUFKbzVzSkxrZk4tdkNhQzZoNHhqRF92d042NHRfR1ItNA?oc=5"
-    },
-    {
-      "title": "外交部歡迎美國南部地區州議會領袖訪問團訪台",
-      "source": "中華民國外交部全球資訊網",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BRktyd1I3MUFuVXRhWjR5d0ZCRWw0eUpySGlPdEw1WDVObDNSM2FxSXdLeW5yN25WcGQxcHlTU28wQ0hSZE05eDRJUmh5bFpRQ2hXdTh5T1hBdUNRTWQ2Nmg1WmMzZw?oc=5"
-    },
-    {
-      "title": "外交部誠摯歡迎紐西蘭跨黨派國會議員訪問團來台",
-      "source": "中華民國外交部全球資訊網",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nbDZqY29fbFg3aVpLT2x0aS1QZFhBUmgxbmF6eXJYTm45Mi1BNGdPUEx3OXdSdEhIbWlya2VWUjNhZzVmWGtxcXpjSFZ6b3BEU2VxNmNEMldIS2Q0c0ZtakM4MDI4QQ?oc=5"
-    },
-    {
-      "title": "帛琉共和國參議院副參議長科堤率團訪台，深化台帛國會交流及拓展多元合作",
-      "source": "中華民國外交部全球資訊網",
-      "date": "2026-12-12",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16Y2VVazJDMGx2UVdiU0tnem5ITFRYR25MZF9iSEZyc29xc2NKZEJ5a3BuSkdwUkp1dkdMLXR2UFc2VUVtUWRFaTJOQnV6QlZTNkFUenhlb1VtSHFXQ0FFd0xPYk1wUQ?oc=5"
+      "title": "外交部：邦交國青年圓夢計畫2026年共83人來台交流- 政治",
+      "source": "華視新聞網",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IeGNlYjBuT1ZIdG5wNDZ4dl9lQ3pmMDBTVnNWaDAxaDk4RmRBU2JsN3FrWDF0VFJJNDMtLU9XR21laVAzWjFuMnhKSHBseE9sY2dZa3ZEVXN4d1d2OF9Pa01jZDdTUXI2N2JldWp2YzczZw?oc=5"
     }
   ]
 }
