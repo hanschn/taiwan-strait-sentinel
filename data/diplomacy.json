@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-30",
-  "lastChecked": "2026-12-30T02:32:34+00:00",
+  "updated": "2026-12-31",
+  "lastChecked": "2026-12-31T02:21:15+00:00",
   "windowDays": 14,
   "count7d": 12,
   "events": [
+    {
+      "title": "【歷史上的今天】1969/12/30 美參院領袖史谷特抵台訪問重申尼克森挺台軍售立場| 生活",
+      "source": "聯合影音",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VenVuZHhfR19jMlhtdlRtNGtJNWd5b21TREROQ3NZRjVXMHFLVDZ1YVFLNjhOY05RcEhsbm42MHR4QjBHZ2RpbUpn?oc=5"
+    },
+    {
+      "title": "討論牆 | 美眾議員金映玉訪台 總統頒授大綬景星勳章",
+      "source": "LINE TODAY",
+      "date": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZYVo4ZkJtSWh4UTRoRW9KcU52UE5Fcm1janREaG5ORlNjamJqU3lmSEU0bmZWVDh5YmtfX01zWTZXbHNFSzdPRkc3aHk3SFIxUTJST2JwSEJ5SFczRU1vNExsRzA?oc=5"
+    },
     {
       "title": "卸任前再訪台 美國共和黨眾議員當面表態：對台承諾不會改變 | 鍾秉哲 | 新聞",
       "source": "風傳媒",
@@ -17,34 +29,10 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9EUFp6MWNoaDdvZkpHZWVpSkUtUmVXX2Q2eHZfTTFiSE4zcTBXQU1vT3dfc0Y4ZmFlYktrRnBDYmlXWjJDd29vZ1p2WmE0bzBvbXFGTDRJa3pVM3d6cFhCVQ?oc=5"
     },
     {
-      "title": "川普喊「台灣是中國一部分」 共和黨議員金映玉率團來台：台美關係不止於言辭",
-      "source": "鏡報",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSSTBJSVJib2xjRWtNLWNHRHhidk1BcGN1T3dPbGN6NFBlWV90NUhUNjdGRXZocXg5ZkZfNkhUYTFjYkk4bm90QzBmRGVtc1pTZHdj?oc=5"
-    },
-    {
       "title": "美眾議員任內第4度訪台 獲頒勳章",
       "source": "on.cc東網",
       "date": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb2QzMVVSdktTeDRVaF9KUkYxN2EwZDEwUlZOSDl1bEtLSEIxMkNrU1pad1VLU2RlYTRLMEpBbHRBSFVhOVQyemFnaXFuQ2Y5ei1kNTFRcm9FNXRaTTVYVmR6M1RRZWU5RWs3YWItd19ibDlkNmdLRHVra0txOFNOcGJuOG82emVRaUhB?oc=5"
-    },
-    {
-      "title": "美眾議員金映玉訪台 總統頒授大綬景星勳章",
-      "source": "自由時報",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1adTd0ZmF3SjliUFJRaFN5NkRhVHkzak5aSDRSaHR0QW03MlZQVG9OR2pBMnpvOHpzdC1KLUJtcjNKOUlFYllwb2Z3bS1ZN3NiS0NkRUNKd0pPZ3pNa1ItZtIBZkFVX3lxTE9MYnNBd3pyYlY5WTdxeGI3WUgwSDg4ajZCbDhvVFpDUWFRRzlGY0E3ekJCM2Z1QVA3XzRKODJtcTE2Y0M3M3ZxalRoTXlvczV5bXFUeXhDTGZwTGYxRUZTWHVUR1JZZw?oc=5"
-    },
-    {
-      "title": "美眾議員金映玉訪台 總統頒授大綬景星勳章 | 自由電子報",
-      "source": "LINE TODAY",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sWWt0WEdzRlVtUDhMbzQzWVNMbU1qSXhKcVJNWVBkZnpkUGttbERST2Q5MUduVmMtNVhJcXlfQWlqSkFITmx3Wnl6RDFTb2xLMXkyYWpn?oc=5"
-    },
-    {
-      "title": "美眾議員4度訪台 獲頒勳章",
-      "source": "東方日報",
-      "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMXJ4Tk5zUGt4b0JSSFRNTUNtcHlPTEFwa3BYc2lkb0s2UW84MzAzNTlrdHJEMnpmZ1kzcHJrQTNka1dFdG9BVHFNSHlBdTZoRGp3UXJLS0dlaDlsT3QzdWdqSkpZUVdpNjUycFB2ZldkQVpWSzdfaFJJOVpxSFZYR0RqN2NTSWpWeXkyRTBWYTZ0OHRfSzFEQlB1STRpZU9MU0dHdVdieWhrcW9VVUpUM0RNTC11RVVndl9sZnhIeEJ5MHJ6NjBncUs5ZUNHaEh2OTJGeVZ3ZloxRWY1LUYwZUdiay11SmdudU5DSTZYUENSdWotMnBEUGpZSUNpbGp4Sk4wZktzcWFhWHA4NmdvS1hZTWZWQzZyc1d1eGdkZS1ZMzg5RTNmc0V0NA?oc=5"
     },
     {
       "title": "美國眾議員金映玉訪台 獲賴總統頒授大綬景星勳章",
@@ -53,10 +41,22 @@
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qQ284dFk0eGtfX2dZSGVaVVVuTnl1MUlUcTZ2MVZSVzl0djlxcGx4SnlZdlA0dkJuNllVTHJsNmRuWkFmNEtWMS1sWV8yRGh6YTcw?oc=5"
     },
     {
-      "title": "卸任前再訪台 美國共和黨眾議員當面表態：對台承諾不會改變",
-      "source": "Yahoo新聞",
+      "title": "美眾議員金映玉訪台 總統頒授大綬景星勳章 | 自由電子報",
+      "source": "LINE TODAY",
       "date": "2026-12-29",
-      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQUGtJSlpScldraGdPbkhQTE44Y3NsN24tYmFJdGIzSk9MaWtwMGZPWTgtQWc5YXN2a2dhaWp3WTlRNXpxd1ZoQjdwcTdYbnNxUDBjLXFVMFdVTDZSbEZaLTVobWVUbDA1azZXd1lKdXI2WmhsWXVfOG5BRWJtVGNlODNPem9LYUU5WmxUbF83NExYamJYR09FdFBrbjJrb1duN3JCaFJRYVM1NnpnQXJWakJYZXpNcVdLNEQ0OGd4ZkI2ZGh2ZFpfUnJGQmQ1UTN6RXcyUl9pcXR0MHdiY1VkeUxoUFhxa2draEhnSmtCUGE0S21nZ0ZOSjBkSnY2emNKclBla2dpaTRzakdpdmZiMzhJaVB4ZTd1bERJSm9zZUVPd3FMbklOUU95U2xpamlfa3hJNG85R0FuSnBIQWp3cmIyR3puM3pEQjFIQXhCRUVhTl9wSTJodE5aWUdmbUFvRHd2TDJEQXRFU01sUWJCNEQtS1o0TUZ3Q2IzYy1ab0IxazFZVUd2NkZUclU1Zw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sWWt0WEdzRlVtUDhMbzQzWVNMbU1qSXhKcVJNWVBkZnpkUGttbERST2Q5MUduVmMtNVhJcXlfQWlqSkFITmx3Wnl6RDFTb2xLMXkyYWpn?oc=5"
+    },
+    {
+      "title": "美眾議員金映玉訪台 總統頒授大綬景星勳章",
+      "source": "自由時報",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1adTd0ZmF3SjliUFJRaFN5NkRhVHkzak5aSDRSaHR0QW03MlZQVG9OR2pBMnpvOHpzdC1KLUJtcjNKOUlFYllwb2Z3bS1ZN3NiS0NkRUNKd0pPZ3pNa1ItZtIBZkFVX3lxTE9MYnNBd3pyYlY5WTdxeGI3WUgwSDg4ajZCbDhvVFpDUWFRRzlGY0E3ekJCM2Z1QVA3XzRKODJtcTE2Y0M3M3ZxalRoTXlvczV5bXFUeXhDTGZwTGYxRUZTWHVUR1JZZw?oc=5"
+    },
+    {
+      "title": "美眾議員4度訪台 獲頒勳章",
+      "source": "東方日報",
+      "date": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQMXJ4Tk5zUGt4b0JSSFRNTUNtcHlPTEFwa3BYc2lkb0s2UW84MzAzNTlrdHJEMnpmZ1kzcHJrQTNka1dFdG9BVHFNSHlBdTZoRGp3UXJLS0dlaDlsT3QzdWdqSkpZUVdpNjUycFB2ZldkQVpWSzdfaFJJOVpxSFZYR0RqN2NTSWpWeXkyRTBWYTZ0OHRfSzFEQlB1STRpZU9MU0dHdVdieWhrcW9VVUpUM0RNTC11RVVndl9sZnhIeEJ5MHJ6NjBncUs5ZUNHaEh2OTJGeVZ3ZloxRWY1LUYwZUdiay11SmdudU5DSTZYUENSdWotMnBEUGpZSUNpbGp4Sk4wZktzcWFhWHA4NmdvS1hZTWZWQzZyc1d1eGdkZS1ZMzg5RTNmc0V0NA?oc=5"
     },
     {
       "title": "宏都拉斯國會友台小組擬明年訪台外交部：誠摯歡迎| 政治",
