@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2027-01-02T05:02:42+00:00",
+  "updatedAt": "2027-01-02T13:08:05+00:00",
   "question": "中國 2026–27 對台動武機率",
-  "prob": 0.0696,
+  "prob": 0.0682,
   "spread": {
-    "min": 0.049,
+    "min": 0.047,
     "max": 0.1211332987274228
   },
   "sources": [
     {
       "name": "Polymarket",
       "kind": "real",
-      "prob": 0.049,
-      "volume": 944548.069705,
-      "volumeLabel": "$944.5K",
+      "prob": 0.047,
+      "volume": 963113.267489,
+      "volumeLabel": "$963.1K",
       "question": "Will China invade Taiwan by June 30, 2027?",
       "url": "https://polymarket.com/event/will-china-invade-taiwan-by-june-30-2027",
       "weight": 1.0
